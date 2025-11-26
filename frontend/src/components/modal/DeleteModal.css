@@ -1,0 +1,39 @@
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalBox {
+  background: white;
+  padding: 2rem;
+  border-radius: var(--radius);
+  width: 90%;
+  max-width: 35rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.modalActions {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.cancel {
+  background: #bdc3c7;
+}
+
+.delete {
+  background: #e74c3c;
+  color: white;
+}

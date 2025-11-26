@@ -1,0 +1,142 @@
+.taskCard {
+  background: var(--card-bg, white);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.taskCard:hover {
+  transform: translateY(-0.3rem);
+}
+
+/* Overdue tasks (automatic strike-through and border) */
+.taskCard.overdue {
+  border-left: 4px solid #e74c3c;
+  opacity: 0.8;
+  background: var(--card-bg, #f8f8f8);
+}
+
+/* Completed tasks (manual checkbox) */
+.taskCard.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.taskTitle {
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.taskDesc {
+  font-size: 1.6rem;
+  margin-top: 0.3rem;
+  color: var(--text-color, #333);
+}
+
+.taskDate {
+  font-size: 1.4rem;
+  color: var(--text-muted, #777);
+  margin-top: 0.5rem;
+}
+
+.taskRow {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Checkbox */
+.checkboxLabel {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 1rem;
+  position: relative;
+}
+
+.checkboxLabel input {
+  display: none;
+}
+
+.checkboxFake {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-teal);
+  border-radius: 4px;
+  display: inline-block;
+  margin-right: 0.5rem;
+  position: relative;
+}
+
+.checkboxLabel input:checked + .checkboxFake::after {
+  content: "✔";
+  position: absolute;
+  top: -2px;
+  left: 2px;
+  font-size: 1.2rem;
+  color: var(--color-teal);
+}
+
+/* Actions buttons */
+.taskActions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.taskActions button {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  background: var(--color-teal);
+  color: var(--color-white);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.taskActions button:last-child {
+  background: var(--color-orange);
+}
+
+.editBtn {
+  background: var(--color-teal);
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+}
+
+.deleteBtn {
+  background: #e74c3c;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+}
+
+/* Dark mode */
+body.dark-mode .taskCard {
+  background: #1e1e2f;
+  color: #f0f0f0;
+}
+
+body.dark-mode .taskCard.done,
+body.dark-mode .taskCard.overdue {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+body.dark-mode .checkboxFake {
+  border-color: #40e0d0;
+}
+
+body.dark-mode .checkboxLabel input:checked + .checkboxFake::after {
+  color: #40e0d0;
+}
+
+body.dark-mode .editBtn {
+  background: #40e0d0;
+  color: #000;
+}
+
+body.dark-mode .deleteBtn {
+  background: #e74c3c;
+  color: #fff;
+}

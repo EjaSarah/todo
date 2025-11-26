@@ -1,0 +1,49 @@
+.taskList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.taskCard {
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: var(--color-white);
+  box-shadow: var(--shadow);
+  transition: transform var(--transition);
+}
+
+.taskCard:hover {
+  transform: translateY(-0.3rem);
+}
+
+.taskActions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.taskActions button {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  background: var(--color-teal);
+  color: var(--color-white);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.taskActions button:last-child {
+  background: var(--color-orange);
+}
+
+.taskActions button:hover {
+  opacity: 0.9;
+}
+
+.emptyState {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.8rem;
+  color: var(--color-teal);
+}

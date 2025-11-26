@@ -1,0 +1,86 @@
+/* Import Nunito font */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap");
+
+/* Root variables */
+:root {
+  --font: "Nunito", sans-serif;
+  --color-white: #ffffff;
+  --color-teal: #1abc9c;
+  --color-orange: #f39c12;
+  --color-turquoise: #40e0d0;
+  --color-bg-gradient: linear-gradient(
+    1390deg,
+    var(--color-teal),
+    var(--color-orange),
+    var(--color-turquoise),
+    var(--color-white)
+  );
+  --radius: 8px;
+  --spacing: 1rem;
+  --transition: 0.3s ease;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+  font-family: var(--font);
+  background: var(--color-bg-gradient);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+.container {
+  max-width: 120rem; /* 1200px */
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--bg-color, #f0f0f0);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: #eee;
+}
+
+header span {
+  margin-right: 1rem;
+}
+
+/* darkmode */
+.darkModeToggle {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  margin: 1rem;
+  cursor: pointer;
+  border: none;
+  background: var(--color-teal);
+  color: white;
+  font-weight: 600;
+}
