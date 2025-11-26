@@ -1,87 +1,9 @@
-// import express from "express";
-// import mongoose from "mongoose";
-// import cors from "cors";
-// import dotenv from "dotenv";
-// import Task from "./models/Task.js";
+// https://todo-three-henna-34.vercel.app/
 
-// // …it loads environment variables from your .env file into process.env.
-// dotenv.config();
+// https://todo-backend-oa6tuwhfi-sarah-ejas-projects.vercel.app/
+// https://todo-frontend-3iy7xn5uo-sarah-ejas-projects.vercel.app/auth
 
-// const app = express();
-// const PORT = process.env.PORT || 3000;
-
-// // Middleware
-// app.use(cors());
-// app.use(express.json());
-
-// // MongoDB Atlas connection
-// mongoose
-//   .connect(process.env.MONGO_URI)
-//   .then(() => console.log("✅ Connected to MongoDB Atlas"))
-//   .catch((err) => console.error("❌ MongoDB connection error:", err));
-
-// // Routes
-
-// // Create task
-// app.post("/tasks", async (req, res) => {
-//   try {
-//     const task = await Task.create(req.body);
-//     res.status(201).json(task);
-//   } catch (err) {
-//     res.status(500).json({ error: err.message });
-//   }
-// });
-
-// // Read all tasks
-// app.get("/tasks", async (req, res) => {
-//   try {
-//     // Order them by createdAt from newest → oldest
-//     const tasks = await Task.find().sort({ createdAt: -1 });
-//     res.json(tasks);
-//   } catch (err) {
-//     res.status(500).json({ error: err.message });
-//   }
-// });
-
-// // Update task
-// app.put("/tasks/:id", async (req, res) => {
-//   try {
-//     const updatedTask = await Task.findByIdAndUpdate(req.params.id, req.body, {
-//       new: true,
-//     });
-//     res.json(updatedTask);
-//   } catch (err) {
-//     res.status(500).json({ error: err.message });
-//   }
-// });
-
-// // Delete task
-// app.delete("/tasks/:id", async (req, res) => {
-//   try {
-//     await Task.findByIdAndDelete(req.params.id);
-//     res.json({ message: "Task deleted" });
-//   } catch (err) {
-//     res.status(500).json({ error: err.message });
-//   }
-// });
-
-// // Start server
-
-// app.listen(PORT, () =>
-//   console.log(`Server running on http://localhost:${PORT}`)
-// );
-
-// for frotend
-// fetch("http://localhost:3000/auth/login", {
-//   method: "POST",
-//   headers: { "Content-Type": "application/json" },
-//   credentials: "include", // IMPORTANT for cookies
-//   body: JSON.stringify({ email, password }),
-// });
-
-// axios.post("http://localhost:3000/auth/login", { email, password }, {
-//   withCredentials: true // important!
-// });
+// https://todo-self-mu.vercel.app/ https://todo-three-henna-34.vercel.app/
 
 import express from "express";
 import mongoose from "mongoose";

@@ -53,10 +53,14 @@ router.post("/login", async (req, res) => {
     });
 
     // SECURE HTTP-ONLY COOKIE
+    //
+
+    const isProduction = process.env.NODE_ENV === "production";
+
     res.cookie("token", token, {
       httpOnly: true,
-      secure: false, // ❗ change to true when using HTTPS
-      sameSite: "strict",
+      secure: isProduction, // true in prod (HTTPS)
+      sameSite: isProduction ? "none" : "lax", // 'none' allows cross-origin in prod
       maxAge: 7 * 24 * 60 * 60 * 1000,
     });
 
